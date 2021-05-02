@@ -1,5 +1,5 @@
-Telegram for Support,
-### https://t.me/get_u18
+### Telegram for Support,
+https://t.me/get_u18
 ***
-My Discord Server,
-### https://discord.gg/d9bh9ZgSmv
+### My Discord Server,
+https://discord.gg/d9bh9ZgSmv
