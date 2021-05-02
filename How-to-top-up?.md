@@ -18,3 +18,7 @@
 
 ## How to Top-up ( Basic )
 https://youtu.be/-QQ5TAmYbUM
+
+## How long do I need to wait after topping up via Bank Transfer / Paynow / Credit or Debit card?
+You should received it almost immediately.
+Contact Customer Support if you facing difficulty.
