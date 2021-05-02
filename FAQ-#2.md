@@ -8,4 +8,6 @@ But there are alternatives way to withdraw the money!
 
 ## Does _GET_ provide a debit card statement?
 1) Get doesn't provide (paper) statements - 100% digital
-2) They are working on allowing you to access it right from within the app, and update as soon that's available. For now, they will get one of their _Human Support_ to prioritise your case inside your Get app.
+2) They are working on allowing you to access it right from within the app, and update as soon that's available. 
+
+For now, they will get one of their _Human Support_ to prioritise your case inside your Get app.
