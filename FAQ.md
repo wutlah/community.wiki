@@ -6,3 +6,4 @@ No you can't due to Monetary Authority of Singapore (MAS) Policy.
 
 Watch the video for more information.
 
+![](https://github.com/wutlah/community/blob/main/ezgif.com-gif-maker%20(1).gif)
