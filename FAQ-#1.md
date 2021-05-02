@@ -7,3 +7,7 @@ No you can't due to Monetary Authority of Singapore (MAS) Policy.
 Watch the video for more information.
 
 ![](https://github.com/wutlah/community/blob/main/ezgif.com-gif-maker%20(1).gif)
+
+## How long do I need to wait after topping up via Bank Transfer / Paynow / Credit or Debit card?
+You should received it almost immediately.
+Contact Customer Support if you facing difficulty.
