@@ -1,5 +1,5 @@
 ### Telegram for Support,
 https://t.me/get_u18
 ***
-### My Discord Server,
-https://discord.gg/d9bh9ZgSmv
+### Want to improve the Wikipedia?
+Join Telegram and Message @wutlah
